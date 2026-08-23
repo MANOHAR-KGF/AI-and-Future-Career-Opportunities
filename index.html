@@ -1,0 +1,739 @@
+<!-- =========================================================
+     SCHOOL RESOURCE CENTER
+     AI AND FUTURE CAREER OPPORTUNITIES
+     KANNADA + ENGLISH
+     ISOLATED BLOGGER WIDGET
+========================================================= -->
+
+<div id="src-aicareer-notes">
+
+<style>
+/* =========================
+   ISOLATED MAIN CONTAINER
+========================= */
+#src-aicareer-notes,
+#src-aicareer-notes *{
+    box-sizing:border-box;
+}
+
+#src-aicareer-notes{
+    --blue:#2563eb;
+    --dark:#173b82;
+    --cyan:#06b6d4;
+    --green:#059669;
+    --orange:#f59e0b;
+    --red:#ef4444;
+    --purple:#7c3aed;
+    --text:#243b64;
+    --light:#f5f9ff;
+    --border:#dbe5f1;
+
+    width:100%;
+    max-width:950px;
+    margin:20px auto;
+    padding:0;
+    font-family:"Noto Sans Kannada","Nirmala UI",Arial,sans-serif;
+    color:var(--text);
+    line-height:1.8;
+    background:#fff;
+}
+
+/* =========================
+   HEADER
+========================= */
+#src-aicareer-notes .src-header{
+    position:relative;
+    overflow:hidden;
+    padding:35px 22px;
+    text-align:center;
+    border-radius:24px;
+    color:#fff;
+    background:
+    linear-gradient(135deg,#173b82,#2563eb,#06b6d4);
+    box-shadow:0 12px 35px rgba(37,99,235,.25);
+}
+
+#src-aicareer-notes .src-header:before,
+#src-aicareer-notes .src-header:after{
+    content:"";
+    position:absolute;
+    border-radius:50%;
+    background:rgba(255,255,255,.10);
+}
+
+#src-aicareer-notes .src-header:before{
+    width:180px;
+    height:180px;
+    left:-70px;
+    top:-70px;
+}
+
+#src-aicareer-notes .src-header:after{
+    width:220px;
+    height:220px;
+    right:-100px;
+    bottom:-100px;
+}
+
+#src-aicareer-notes .src-header>*{
+    position:relative;
+    z-index:2;
+}
+
+#src-aicareer-notes .src-logo{
+    display:inline-block;
+    padding:6px 15px;
+    border:1px solid rgba(255,255,255,.4);
+    border-radius:30px;
+    background:rgba(255,255,255,.12);
+    font-size:13px;
+    font-weight:700;
+    letter-spacing:.5px;
+    margin-bottom:12px;
+}
+
+#src-aicareer-notes .src-header h1{
+    margin:0 0 8px;
+    font-size:29px;
+    line-height:1.35;
+    font-weight:800;
+}
+
+#src-aicareer-notes .src-header p{
+    margin:0;
+    font-size:16px;
+    opacity:.95;
+}
+
+/* =========================
+   TOOLBAR
+========================= */
+#src-aicareer-notes .src-toolbar{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+    align-items:center;
+    justify-content:center;
+    margin:18px 0;
+}
+
+#src-aicareer-notes .src-search{
+    flex:1 1 280px;
+    min-width:220px;
+    padding:13px 17px;
+    border:1px solid var(--border);
+    border-radius:14px;
+    outline:none;
+    font-size:15px;
+    background:#f8fbff;
+    color:#173b82;
+}
+
+#src-aicareer-notes .src-search:focus{
+    border-color:var(--blue);
+    box-shadow:0 0 0 3px rgba(37,99,235,.10);
+}
+
+#src-aicareer-notes .src-btn{
+    border:0;
+    border-radius:13px;
+    padding:12px 18px;
+    cursor:pointer;
+    font-weight:700;
+    font-family:inherit;
+    color:#fff;
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+    box-shadow:0 6px 16px rgba(37,99,235,.20);
+}
+
+#src-aicareer-notes .src-btn:hover{
+    transform:translateY(-1px);
+}
+
+/* =========================
+   INTRO CARD
+========================= */
+#src-aicareer-notes .src-intro{
+    padding:22px;
+    margin-bottom:18px;
+    border-radius:18px;
+    background:linear-gradient(135deg,#eff6ff,#f0fdfa);
+    border:1px solid #d9e8fb;
+}
+
+#src-aicareer-notes .src-intro h2{
+    margin:0 0 10px;
+    color:#173b82;
+    font-size:21px;
+}
+
+#src-aicareer-notes .src-intro p{
+    margin:7px 0;
+}
+
+/* =========================
+   CONTENT CARDS
+========================= */
+#src-aicareer-notes .src-section{
+    margin:18px 0;
+    padding:22px;
+    border:1px solid var(--border);
+    border-radius:20px;
+    background:#fff;
+    box-shadow:0 5px 18px rgba(25,55,100,.06);
+    page-break-inside:avoid;
+}
+
+#src-aicareer-notes .src-title{
+    display:flex;
+    gap:13px;
+    align-items:flex-start;
+    margin-bottom:15px;
+}
+
+#src-aicareer-notes .src-number{
+    flex:0 0 42px;
+    width:42px;
+    height:42px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:50%;
+    color:#fff;
+    font-weight:800;
+    background:linear-gradient(135deg,#2563eb,#06b6d4);
+    box-shadow:0 5px 14px rgba(37,99,235,.25);
+}
+
+#src-aicareer-notes .src-title h2{
+    margin:0;
+    color:#173b82;
+    font-size:20px;
+    line-height:1.45;
+}
+
+#src-aicareer-notes .src-en{
+    display:block;
+    font-size:15px;
+    color:#2563eb;
+    font-weight:700;
+    margin-top:2px;
+}
+
+#src-aicareer-notes p{
+    margin:9px 0;
+}
+
+#src-aicareer-notes ul{
+    margin:8px 0;
+    padding-left:24px;
+}
+
+#src-aicareer-notes li{
+    margin:7px 0;
+}
+
+/* =========================
+   HIGHLIGHT BOX
+========================= */
+#src-aicareer-notes .src-highlight{
+    margin:15px 0;
+    padding:15px 17px;
+    border-left:5px solid var(--blue);
+    border-radius:12px;
+    background:#f3f8ff;
+}
+
+#src-aicareer-notes .src-tip{
+    border-left-color:var(--green);
+    background:#effcf6;
+}
+
+#src-aicareer-notes .src-warning{
+    border-left-color:var(--orange);
+    background:#fff9ed;
+}
+
+/* =========================
+   TWO COLUMN
+========================= */
+#src-aicareer-notes .src-grid{
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:15px;
+    margin-top:15px;
+}
+
+#src-aicareer-notes .src-mini{
+    padding:17px;
+    border-radius:15px;
+    background:#f7faff;
+    border:1px solid #e1eaf6;
+}
+
+#src-aicareer-notes .src-mini h3{
+    margin:0 0 8px;
+    color:#173b82;
+    font-size:17px;
+}
+
+/* =========================
+   PROMPT BOX
+========================= */
+#src-aicareer-notes .src-prompt{
+    margin:12px 0;
+    padding:17px;
+    border-radius:15px;
+    background:#111827;
+    color:#f8fafc;
+    font-family:"Noto Sans Kannada",Arial,sans-serif;
+    overflow-x:auto;
+}
+
+#src-aicareer-notes .src-prompt-title{
+    color:#67e8f9;
+    font-weight:800;
+    margin-bottom:7px;
+}
+
+/* =========================
+   STEP CARDS
+========================= */
+#src-aicaer-notes .src-steps{
+    display:grid;
+    gap:11px;
+    margin-top:14px;
+}
+
+#src-aicareer-notes .src-step{
+    display:flex;
+    gap:12px;
+    align-items:flex-start;
+    padding:14px;
+    border-radius:14px;
+    background:#f8fbff;
+    border:1px solid #e1eaf6;
+}
+
+#src-aicareer-notes .src-step-no{
+    flex:0 0 34px;
+    height:34px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-radius:10px;
+    color:#fff;
+    background:linear-gradient(135deg,#7c3aed,#2563eb);
+    font-weight:800;
+}
+
+/* =========================
+   CHECKLIST
+========================= */
+#src-aicareer-notes .src-check{
+    list-style:none;
+    padding-left:0;
+}
+
+#src-aicareer-notes .src-check li{
+    padding:10px 12px;
+    margin:7px 0;
+    border-radius:10px;
+    background:#f6fbff;
+    border:1px solid #e0eaf5;
+}
+
+#src-aicareer-notes .src-check li:before{
+    content:"✓";
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:24px;
+    height:24px;
+    margin-right:8px;
+    border-radius:50%;
+    background:#059669;
+    color:#fff;
+    font-weight:bold;
+}
+
+/* =========================
+   FOOTER
+========================= */
+#src-aicareer-notes .src-footer{
+    margin-top:25px;
+    padding:22px;
+    text-align:center;
+    border-radius:20px;
+    background:linear-gradient(135deg,#172554,#173b82);
+    color:#fff;
+}
+
+#src-aicareer-notes .src-footer-title{
+    font-size:19px;
+    font-weight:800;
+}
+
+#src-aicareer-notes .src-footer a{
+    display:inline-block;
+    margin-top:8px;
+    color:#fff;
+    font-weight:800;
+    text-decoration:none;
+    border-bottom:1px dashed rgba(255,255,255,.8);
+}
+
+/* =========================
+   COPY MESSAGE
+========================= */
+#src-aicareer-notes .src-copy-msg{
+    position:fixed;
+    left:50%;
+    bottom:25px;
+    transform:translateX(-50%) translateY(80px);
+    z-index:999999;
+    background:#111827;
+    color:#fff;
+    padding:11px 18px;
+    border-radius:30px;
+    font-size:14px;
+    opacity:0;
+    transition:.3s;
+    pointer-events:none;
+}
+
+#src-aicareer-notes .src-copy-msg.show{
+    transform:translateX(-50%) translateY(0);
+    opacity:1;
+}
+
+/* =========================
+   MOBILE
+========================= */
+@media(max-width:650px){
+    #src-aicareer-notes{ padding:8px; }
+    #src-aicareer-notes .src-header{ padding:27px 15px; border-radius:18px; }
+    #src-aicareer-notes .src-header h1{ font-size:22px; }
+    #src-aicareer-notes .src-header p{ font-size:14px; }
+    #src-aicaer-notes .src-section{ padding:16px; border-radius:16px; }
+    #src-aicareer-notes .src-title h2{ font-size:17px; }
+    #src-aicareer-notes .src-en{ font-size:14px; }
+    #src-aicareer-notes .src-grid{ grid-template-columns:1fr; }
+    #src-aicareer-notes .src-number{ flex-basis:38px; width:38px; height:38px; }
+}
+
+/* =========================
+   PRINT
+========================= */
+@media print{
+    body{ margin:0!important; padding:0!important; background:#fff!important; }
+    #src-aicareer-notes{ max-width:none!important; width:100%!important; margin:0!important; padding:15mm 12mm 18mm!important; box-shadow:none!important; }
+    #src-aicareer-notes .src-toolbar{ display:none!important; }
+    #src-aicareer-notes .src-header{ box-shadow:none!important; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+    #src-aicareer-notes .src-section{ box-shadow:none!important; }
+    #src-aicareer-notes .src-print-header{ display:block!important; position:fixed; top:0; left:0; right:0; height:12mm; text-align:center; font-size:10pt; font-weight:bold; color:#173b82; background:#fff; border-bottom:1px solid #ccd7e6; padding:3mm; }
+    #src-aicareer-notes .src-print-footer{ display:block!important; position:fixed; bottom:0; left:0; right:0; height:12mm; text-align:center; font-size:8.5pt; color:#173b82; background:#fff; border-top:1px solid #ccd7e6; padding:3mm; }
+    #src-aicareer-notes .src-print-footer a{ color:#173b82!important; text-decoration:none!important; }
+    #src-aicareer-notes .src-footer{ display:none!important; }
+    #src-aicareer-notes .src-section{ break-inside:avoid; page-break-inside:avoid; }
+}
+
+#src-aicareer-notes .src-print-header,
+#src-aicareer-notes .src-print-footer{
+    display:none;
+}
+</style>
+
+<!-- PRINT HEADER -->
+<div class="src-print-header">
+    SCHOOL RESOURCE CENTER
+</div>
+
+<!-- ================= HEADER ================= -->
+<div class="src-header">
+    <div class="src-logo">
+        🎓 SCHOOL RESOURCE CENTER
+    </div>
+    <h1>
+        ಭವಿಷ್ಯದಲ್ಲಿ AI ಮತ್ತು ಉದ್ಯೋಗಾವಕಾಶಗಳು
+        <br>
+        AI and Future Career Opportunities
+    </h1>
+    <p>
+        ವಿದ್ಯಾರ್ಥಿಗಳು ಮತ್ತು ಶಿಕ್ಷಕರಿಗಾಗಿ ಸಮಗ್ರ ದ್ವಿಭಾಷಾ ನೋಟ್ಸ್
+        <br>
+        Complete Bilingual Notes for Students & Teachers
+    </p>
+</div>
+
+<!-- ================= TOOLBAR ================= -->
+<div class="src-toolbar">
+    <input type="search" id="srcAIsearch" class="src-search" placeholder="🔎 ವಿಷಯವನ್ನು ಹುಡುಕಿ / Search topic...">
+    <button class="src-btn" onclick="srcAIPrint()">🖨️ Print / ಮುದ್ರಿಸಿ</button>
+</div>
+
+<!-- ================= INTRO ================= -->
+<div class="src-intro">
+    <h2>🤖 ಪರಿಚಯ / Introduction</h2>
+    <p>
+        <strong>ಭವಿಷ್ಯದಲ್ಲಿ AI ಮತ್ತು ಉದ್ಯೋಗಾವಕಾಶಗಳು</strong> ಎಂದರೆ ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ (Artificial Intelligence) ತಂತ್ರಜ್ಞಾನದ ಬೆಳವಣಿಗೆಯಿಂದಾಗಿ ಉದ್ಯೋಗ ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ ಆಗುತ್ತಿರುವ ಬದಲಾವಣೆಗಳು ಮತ್ತು ವಿದ್ಯಾರ್ಥಿಗಳು ಭವಿಷ್ಯದಲ್ಲಿ ಬೆಳೆಸಿಕೊಳ್ಳಬೇಕಾದ ಹೊಸ ಕೌಶಲ್ಯಗಳ ಸಮಗ್ರ ಅಧ್ಯಯನವಾಗಿದೆ.
+    </p>
+    <p>
+        The rise of artificial intelligence is fundamentally transforming the job market, creating new career pathways while shifting the demand towards human-centric skills and technological literacy.
+    </p>
+    <div class="src-highlight src-tip">
+        💡 <strong>ಪ್ರಮುಖ ತತ್ವ / Core Principle:</strong>
+        AI ನಿಮ್ಮ ಉದ್ಯೋಗವನ್ನು ಕಿತ್ತುಕೊಳ್ಳುವುದಿಲ್ಲ; ಬದಲಿಗೆ AI ಅನ್ನು ಸಮರ್ಥವಾಗಿ ಬಳಸಬಲ್ಲ ವ್ಯಕ್ತಿಯು AI ಬಳಸದವನ ಉದ್ಯೋಗವನ್ನು ಪಡೆಯಬಹುದು.
+    </div>
+</div>
+
+<!-- ================= SECTION 01 ================= -->
+<div class="src-section">
+    <div class="src-title">
+        <div class="src-number">01</div>
+        <h2>
+            ಉದ್ಯೋಗ ಮಾರುಕಟ್ಟೆಯಲ್ಲಿ AI ನ ಪ್ರಭಾವ
+            <span class="src-en">Impact of AI on the Job Market</span>
+        </h2>
+    </div>
+    <div class="src-grid">
+        <div class="src-mini">
+            <h3>🔄 ಪುನರಾವರ್ತಿತ ಕೆಲಸಗಳ ಸ್ವಯಂಚಾಲಿತರಣೆ</h3>
+            <p>ಯಂತ್ರಗಳು ಮತ್ತು ಸಾಫ್ಟ್‌ವೇರ್‌ಗಳು ಸರಳ ಹಾಗೂ ಪುನರಾವರ್ತಿತ ಕೆಲಸಗಳನ್ನು (Routine Tasks) ವೇಗವಾಗಿ ನಿರ್ವಹಿಸ ತೊಡಗಿವೆ.</p>
+        </div>
+        <div class="src-mini">
+            <h3>✨ ಹೊಸ ಉದ್ಯೋಗಗಳ ಸೃಷ್ಟಿ</h3>
+            <p>AI ಇಂಜಿನಿಯರಿಂಗ್, ಡೇಟಾ ಸೈನ್ಸ್, ಪ್ರಾಂಪ್ಟ್ ಇಂಜಿನಿಯರಿಂಗ್ ಮತ್ತು ಸೈಬರ್ ಭದ್ರತೆಯಂತಹ ಹೊಸ ಕ್ಷೇತ್ರಗಳು ವೇಗವಾಗಿ ಬೆಳೆಯುತ್ತಿವೆ.</p>
+        </div>
+    </div>
+</div>
+
+<!-- ================= SECTION 02 ================= -->
+<div class="src-section">
+    <div class="src-title">
+        <div class="src-number">02</div>
+        <h2>
+            ಭವಿಷ್ಯಕ್ಕೆ ಬೇಕಾಗುವ ಪ್ರಮುಖ ಕೌಶಲ್ಯಗಳು (Future Skills)
+            <span class="src-en">Essential Skills for the Future</span>
+        </h2>
+    </div>
+    <ul>
+        <li><strong>ತಾಂತ್ರಿಕ ಸಾಕ್ಷರತೆ (AI Literacy):</strong> ಕೃತಕ ಬುದ್ಧಿಮತ್ತೆ ಟೂಲ್‌ಗಳನ್ನು ಅರ್ಥಮಾಡಿಕೊಂಡು ದೈನಂದಿನ ಕೆಲಸಗಳಲ್ಲಿ ಬಳಸುವುದು ಹೇಗೆ ಎಂಬ ಕೌಶಲ್ಯ.</li>
+        <li><strong>ವಿಮರ್ಶಾತ್ಮಕ ಚಿಂತನೆ (Critical Thinking):</strong> AI ನೀಡುವ ಮಾಹಿತಿಯನ್ನು ಕುರುಡಾಗಿ ನಂಬದೆ, ಅದರ ಸತ್ಯಾಸತ್ಯತೆಯನ್ನು ಪರಿಶೀಲಿಸುವ ಸಾಮರ್ಥ್ಯ.</li>
+        <li><strong>ಸೃಜನಶೀಲತೆ ಮತ್ತು ನಾವೀನ್ಯತೆ (Creativity):</strong> ಯಂತ್ರಗಳಿಗೆ ಯೋಚಿಸಲು ಸಾಧ್ಯವಾಗದ ಹೊಸ ಕಲ್ಪನೆಗಳು ಮತ್ತು ಸಮಸ್ಯೆಗಳಿಗೆ ಪರಿಹಾರ ಕಂಡುಕೊಳ್ಳುವುದು.</li>
+        <li><strong>ಭಾವನಾತ್ಮಕ ಬುದ್ಧಿಮತ್ತೆ (Emotional Intelligence):</strong> ಮಾನವೀಯ ಮೌಲ್ಯಗಳು, ನಾಯಕತ್ವ ಮತ್ತು ಪರಸ್ಪರ ಸಂವಹನ ಕೌಶಲ್ಯ.</li>
+    </ul>
+</div>
+
+<!-- ================= SECTION 03 ================= -->
+<div class="src-section">
+    <div class="src-title">
+        <div class="src-number">03</div>
+        <h2>
+            ಮುಂದಿನ ದಿನಗಳಲ್ಲಿ ಬೆಳೆಯಲಿರುವ ಪ್ರಮುಖ ಕ್ಷೇತ್ರಗಳು
+            <span class="src-en">Top Growing Career Fields in AI Era</span>
+        </h2>
+    </div>
+    <div class="src-steps">
+        <div class="src-step">
+            <div class="src-step-no">1</div>
+            <div><strong>AI ಮತ್ತು ಮೆಷಿನ್ ಲರ್ನಿಂಗ್ ಅಭಿವೃದ್ಧಿ:</strong> ಅಲ್ಗಾರಿದಮ್‌ಗಳನ್ನು ಸೃಷ್ಟಿಸುವ ಮತ್ತು ರೋಬೋಟಿಕ್ಸ್ ವಿನ್ಯಾಸಗೊಳಿಸುವ ಉದ್ಯೋಗಗಳು.<br>AI development, machine learning, and robotics engineering.</div>
+        </div>
+        <div class="src-step">
+            <div class="src-step-no">2</div>
+            <div><strong>ಡೇಟಾ ವಿಶ್ಲೇಷಣೆ (Data Science):</strong> ಬೃಹತ್ ಪ್ರಮಾಣದ ದತ್ತಾಂಶಗಳನ್ನು ವಿಶ್ಲೇಷಿಸಿ ನಿರ್ಧಾರ ಕೈಗೊಳ್ಳುವ ತಜ್ಞರು.<br>Data analysis and AI-driven business intelligence.</div>
+        </div>
+        <div class="src-step">
+            <div class="src-step-no">3</div>
+            <div><strong>ಡಿಜಿಟಲ್ ಶಿಕ್ಷಣ ಮತ್ತು ಕಂಟೆಂಟ್ ರಚನೆ:</strong> AI ತಂತ್ರಜ್ಞಾನವನ್ನು ಬಳಸಿ ಶೈಕ್ಷಣಿಕ ಸಂಪನ್ಮೂಲಗಳನ್ನು ರೂಪಿಸುವ ವೃತ್ತಿಗಳು.<br>Educational content creation and AI-assisted tutoring tools.</div>
+        </div>
+    </div>
+</div>
+
+<!-- ================= SECTION 04 ================= -->
+<div class="src-section">
+    <div class="src-title">
+        <div class="src-number">04</div>
+        <h2>
+            ವಿದ್ಯಾರ್ಥಿಗಳು ಈಗಿನಿಂದಲೇ ಏನು ಮಾಡಬೇಕು?
+            <span class="src-en">What Students Should Do Right Now</span>
+        </h2>
+    </div>
+    <div class="src-highlight src-warning">
+        ⚠️ <strong>ಮುಖ್ಯ ಸಲಹೆಗಳು / Important Advice:</strong>
+        <ul>
+            <li>ಕೇವಲ ಬಾಯಿಪಾಠ ಮಾಡುವ ವಿದ್ಯಾಭ್ಯಾಸವನ್ನು ಬಿಟ್ಟು, ವಿಷಯವನ್ನು ಆಳವಾಗಿ ಅರ್ಥಮಾಡಿಕೊಳ್ಳುವ (Conceptual Learning) ಅಭ್ಯಾಸ ರೂಢಿಸಿಕೊಳ್ಳಿ.</li>
+            <li>ಹೊಸ ತಂತ್ರಜ್ಞಾನಗಳನ್ನು ಕಲಿಯಲು ಸದಾ ಮುಕ್ತರಾಗಿರಿ (Continuous Learning / Upskilling).</li>
+            <li>ಕೋಡಿಂಗ್, ಸಮಸ್ಯೆ ಪರಿಹಾರ (Problem Solving) ಮತ್ತು ಸಂವಹನ ಕೌಶಲ್ಯಗಳನ್ನು ಬಲಪಡಿಸಿಕೊಳ್ಳಿ.</li>
+        </ul>
+    </div>
+</div>
+
+<!-- ================= SECTION 05 ================= -->
+<div class="src-section">
+    <div class="src-title">
+        <div class="src-number">05</div>
+        <h2>
+            ನೆನಪಿಡಬೇಕಾದ ಪ್ರಮುಖ ಅಂಶಗಳು (Checklist)
+            <span class="src-en">Key Takeaways</span>
+        </h2>
+    </div>
+    <ul class="src-check">
+        <li>AI ಯುಗವು ಉದ್ಯೋಗಗಳನ್ನು ನಾಶ ಮಾಡುವುದಿಲ್ಲ, ಬದಲಿಗೆ ಉದ್ಯೋಗಗಳ ಸ್ವರೂಪವನ್ನು ಬದಲಾಯಿಸುತ್ತದೆ.</li>
+        <li>ತಂತ್ರಜ್ಞಾನದ ಜೊತೆಗೆ ಮಾನವೀಯ ಕೌಶಲ್ಯಗಳಾದ ಸೃಜನಶೀಲತೆ ಮತ್ತು ಭಾವನಾತ್ಮಕ ಬುದ್ಧಿಮತ್ತೆ ಎಂದಿಗೂ ಅತ್ಯಾವಶ್ಯಕ.</li>
+        <li>ನಿರಂತರ ಕಲಿಕೆ ಮತ್ತು ಸ್ಮಾರ್ಟ್ ಕೌಶಲ್ಯಗಳೇ ಭವಿಷ್ಯದ ಯಶಸ್ಸಿನ ಬೀಗದ ಕೈ.</li>
+    </ul>
+</div>
+
+<!-- ================= CONCLUSION ================= -->
+<div class="src-section">
+    <div class="src-title">
+        <div class="src-number">✓</div>
+        <h2>
+            ಸಮಾರೋಪ
+            <span class="src-en">Conclusion</span>
+        </h2>
+    </div>
+    <p>
+        AI ಭವಿಷ್ಯದ ಜಗತ್ತಿನಲ್ಲಿ ಯಶಸ್ಸು ಸಾಧಿಸಲು ನಮಗೆ ಹೊಸ ಅವಕಾಶಗಳ ಬಾಗಿಲನ್ನು ತೆರೆದಿದೆ. ಸರಿಯಾದ ಸಿದ್ಧತೆ ಮತ್ತು ಕೌಶಲ್ಯಗಳೊಂದಿಗೆ ವಿದ್ಯಾರ್ಥಿಗಳು ಭವಿಷ್ಯದ ಅತ್ಯುತ್ತಮ ನಾಯಕರಾಗಬಹುದು.
+    </p>
+    <div class="src-highlight src-tip">
+        🌟 <strong>ಸಂದೇಶ / Message:</strong>
+        <br>
+        <strong>ಭವಿಷ್ಯವು ತಂತ್ರಜ್ಞಾನದ ಕಡೆಗೆ ವಾಲಿದೆ; ನಿಮ್ಮ ಕೌಶಲ್ಯಗಳನ್ನು ಇಂದೇ ತಿದ್ದಿ ಬೆಳೆಸಿಕೊಳ್ಳಿ!</strong>
+        <br>
+        The future belongs to those who learn, unlearn, and adapt with technology!
+    </div>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<div class="src-footer">
+    <div class="src-footer-title">
+        🎓 SCHOOL RESOURCE CENTER
+    </div>
+    <div>
+        Karnataka Educational Resources
+    </div>
+    <a href="https://bilingualmediumschools.blogspot.com/" target="_blank" rel="noopener noreferrer">
+        🌐 https://bilingualmediumschools.blogspot.com/
+    </a>
+    <div style="margin-top:10px;font-size:12px;opacity:.8;">
+        Educational Notes • Kannada + English • AI Career Guide
+    </div>
+</div>
+
+<!-- PRINT FOOTER -->
+<div class="src-print-footer">
+    <strong>SCHOOL RESOURCE CENTER</strong>
+    &nbsp; | &nbsp;
+    <a href="https://bilingualmediumschools.blogspot.com/" target="_blank">
+       bilingualmediumschools.blogspot.com
+    </a>
+</div>
+
+<div class="src-copy-msg" id="srcCopyMessage">
+    📋 ವಿಷಯವನ್ನು ಕಾಪಿ ಮಾಡಲಾಗಿದೆ — 00
+</div>
+
+<script>
+(function(){
+    /* SEARCH */
+    var searchBox = document.getElementById("srcAIsearch");
+    if(searchBox){
+        searchBox.addEventListener("input",function(){
+            var query = this.value.toLowerCase().trim();
+            var sections = document.querySelectorAll("#src-aicareer-notes .src-section");
+            sections.forEach(function(section){
+                var text = section.innerText.toLowerCase();
+                if(text.indexOf(query) !== -1){
+                    section.style.display = "";
+                }else{
+                    section.style.display = "none";
+                }
+            });
+        });
+    }
+
+    /* PRINT */
+    window.srcAIPrint = function(){
+        window.print();
+    };
+
+    /* COPY PROTECTION */
+    document.addEventListener("copy",function(e){
+        var selection = window.getSelection();
+        if(!selection || !selection.toString()){ return; }
+        var copiedText = selection.toString();
+        var finalText = copiedText + "\n\n00\nSCHOOL RESOURCE CENTER\nhttps://bilingualmediumschools.blogspot.com/";
+        if(e.clipboardData){
+            e.clipboardData.setData("text/plain", finalText);
+            e.preventDefault();
+        }
+        var msg = document.getElementById("srcCopyMessage");
+        if(msg){
+            msg.classList.add("show");
+            setTimeout(function(){
+                msg.classList.remove("show");
+            },2200);
+        }
+    });
+})();
+</script>
+
+</div>
+
+
+
+
+
+<head>
+    <meta charset="UTF-8">
+    <!-- ಇದು ಮೊಬೈಲ್‌ನಲ್ಲಿಯೂ ಡೆಸ್ಕ್‌ಟಾಪ್ ವ್ಯೂ ಬರುವುದನ್ನು ಖಚಿತಪಡಿಸುತ್ತದೆ -->
+    <meta name="viewport" content="width=1200, initial-scale=1.0">
+    <title>ನಿಮ್ಮ ಪೇಜ್ ಶೀರ್ಷಿಕೆ</title>
+</head>
+
+
+
+
+
+
+
+
+
+
+
+<style>
+@media print{
+  .no-print{
+    display:none !important;
+  }
+}
+</style>
+
+<div class="no-print" style="text-align:center;margin:15px 0;">
+  <a href="https://bilingualmediumschools.blogspot.com/2026/04/home-page.html"
+     target="_blank"
+     style="display:inline-block;
+            background:#1565c0;
+            color:#fff;
+            text-decoration:none;
+            padding:10px 18px;
+            border-radius:8px;
+            font-weight:bold;
+            font-size:16px;">
+<br> ರಚನೆ: ಮನೋಹರ್ ಆರ್‌ ಕೆ.ಜಿ.ಎಫ್<br>
+    🌐 School Resource Centre – Click Here to Visit
+  </a>
+</div>
+
+
+
+
+
+
+
+
+
+
+
